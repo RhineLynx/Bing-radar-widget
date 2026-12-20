@@ -23,9 +23,9 @@
 
 ## Installation
 
-> **Préversion 2.1.0.** Les tests automatisés et l'essai Qt 6 ont été réalisés, mais l'installation graphique complète reste à confirmer sur des systèmes Debian réels équipés de Plasma 5 et 6. Ce n'est pas une version auditée indépendamment ou certifiée pour la production.
+> **Préversion 2.1.1.** Les tests automatisés et l'essai Qt 6 ont été réalisés, mais l'installation graphique complète reste à confirmer sur des systèmes Debian réels équipés de Plasma 5 et 6. Ce n'est pas une version auditée indépendamment ou certifiée pour la production.
 
-1. Dans la rubrique **Releases**, téléchargez l'archive `Bing-Radar_2.1.0_tout-en-un.zip` (et non l'archive « Source code » générée automatiquement par GitHub).
+1. Dans la rubrique **Releases**, téléchargez l'archive `Bing-Radar_2.1.1_tout-en-un.zip` (et non l'archive « Source code » générée automatiquement par GitHub).
 2. Décompressez l'intégralité du ZIP, puis ouvrez le dossier `Bing-Radar`.
 3. Double-cliquez sur **Installer Bing & Radar**. Autorisez l'exécution si Dolphin vous le demande.
 4. La fenêtre contrôle l'empreinte SHA-256, la clé publique attendue et la signature Ed25519 du programme inclus. Si tout est conforme, choisissez **Installer** ; sinon, l'installation est bloquée.
@@ -50,10 +50,10 @@ Le choix de ville est modifiable via **Configurer Bing & Radar** dans le menu de
 
 La vérification graphique authentifie le programme **interne signé**. Elle ne constitue pas à elle seule une preuve d'authenticité du ZIP extérieur et du lanceur qui l'accompagne. Vérifiez également le SHA-256 du ZIP extérieur via une note de version de confiance avant d'exécuter un programme téléchargé.
 
-Empreinte SHA-256 (format DER) de la clé publique Ed25519 de l'édition 2.1.0 :
+Empreinte SHA-256 (format DER) de la clé publique Ed25519 de l'édition 2.1.1 :
 
 ```
-f57837f80f87c9914f22332e4ce38c31533bd15b771d13cc7a1796e985cfaa81
+8e791e5cf4aaad09544fba851eaef55c1b3a3e43761d97966a59171a6604430f
 ```
 
 La clé de signature éphémère a été supprimée après cette édition ; les futures versions publiques doivent utiliser une identité d'éditeur pérenne. Voir [SECURITY.md](SECURITY.md) et [l'explication détaillée en français](SECURITE-ET-SERVICES.md).
@@ -72,7 +72,7 @@ PYTHONPATH=programme python3 -m unittest discover -s tests -v
 python3 -m unittest discover -s verification/tests -v
 ```
 
-Les 29 tests d'application et les 11 tests de vérification ont réussi lors de la préparation. Un workflow GitHub permet de les relancer. Le test Qt 6 a également validé l'affichage avec un service simulé local. Cela ne remplace ni les essais en situation réelle ni un audit indépendant.
+Les 30 tests d'application et les 11 tests de vérification ont réussi lors de la préparation. Un workflow GitHub permet de les relancer. Lors de la version 2.1.0, le test Qt 6 a également validé l'affichage avec un service simulé local. Cela ne remplace ni les essais en situation réelle ni un audit indépendant.
 
 ## Licence et crédits
 

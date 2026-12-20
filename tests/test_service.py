@@ -175,6 +175,18 @@ class ServiceTests(unittest.TestCase):
         state=svc.State(self.root/'state.json');state.update('weather',value={'temp':5});state.update('weather',error='Indisponible')
         reloaded=svc.State(self.root/'state.json').get();self.assertEqual(reloaded['weather']['temp'],5);self.assertEqual(reloaded['errors']['weather'],'Indisponible')
 
+    def test_refresh_first_request_on_recent_boot(self):
+        service = svc.DataService(self.root/'recent-boot-cache', {'query':'','country_code':''})
+        with patch.object(svc.time, 'monotonic', side_effect=[0, 119.9, 120, 239.9, 240]):
+            self.assertTrue(service.request_refresh())
+            self.assertTrue(all(event.is_set() for event in service.events.values()))
+            for event in service.events.values(): event.clear()
+            self.assertFalse(service.request_refresh())
+            self.assertTrue(all(not event.is_set() for event in service.events.values()))
+            self.assertTrue(service.request_refresh())
+            self.assertFalse(service.request_refresh())
+            self.assertTrue(service.request_refresh())
+
     def test_local_http_and_path_protection(self):
         service=svc.DataService(self.root/'test-cache');service.state.update('weather',value={'temp':7})
         server=svc.LimitedServer(('127.0.0.1',0),svc.Handler);server.data_service=service;server.token='a'*64

@@ -20,8 +20,8 @@ HERE = Path(__file__).resolve().parent
 PAYLOAD = 'PROGRAMME-SIGNE.zip'
 SIGNATURE = 'PROGRAMME-SIGNE.sig'
 PUBLIC_KEY = 'CLE-PUBLIQUE.pem'
-EXPECTED_SHA256 = '4f4d259d74238f838f1141ca241da86c75eb9eec3d6d9af276a8211e666c2e46'
-EXPECTED_KEY_SHA256 = 'f57837f80f87c9914f22332e4ce38c31533bd15b771d13cc7a1796e985cfaa81'
+EXPECTED_SHA256 = 'a04d42ef60053470dc323d5f479dc0a91ac0f7af6a05c5980fa6522eb4cf0bd6'
+EXPECTED_KEY_SHA256 = '8e791e5cf4aaad09544fba851eaef55c1b3a3e43761d97966a59171a6604430f'
 MAX_PAYLOAD = 4 * 1024 * 1024
 MAX_UNPACKED = 8 * 1024 * 1024
 MAX_ENTRIES = 256
@@ -53,7 +53,7 @@ class Dialog:
         message = ('Vérification réussie !\n\n'
                    '✓ Empreinte SHA-256 conforme\n'
                    '✓ Signature Ed25519 valide\n'
-                   '✓ Clé publique conforme à la version 2.1.0\n\n'
+                   '✓ Clé publique conforme à la version 2.1.1\n\n'
                    'Le programme signé n’a pas été modifié.\n'
                    'La vérification s’est déroulée localement, sans Internet.\n\n'
                    'Voulez-vous installer Bing & Radar ?')

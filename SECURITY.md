@@ -2,7 +2,7 @@
 
 ## Scope and trust / Portée et confiance
 
-Bing & Radar 2.1.0 is a **preview**, not an independently audited product. The desktop widget and local service run in the current user's session. The service listens only on loopback and authenticates requests using a private per-installation key, has bounded connections and limits, reads images from a private cache, and restricts outgoing HTTPS destinations.
+Bing & Radar 2.1.1 is a **preview**, not an independently audited product. The desktop widget and local service run in the current user's session. The service listens only on loopback and authenticates requests using a private per-installation key, has bounded connections and limits, reads images from a private cache, and restricts outgoing HTTPS destinations.
 
 Les requêtes HTTP locales sont authentifiées, les images ne sont plus distribuées par le serveur HTTP, et certaines restrictions du processus sont activées. Le lancement de secours hors systemd ne bénéficie pas de toutes les limites de l'unité systemd. La vérification intégrée protège le programme signé mais non le lanceur extérieur. Elle ne garantit pas la sécurité contre un programme ayant déjà les droits du même compte, un administrateur ou une machine compromise.
 
@@ -18,10 +18,10 @@ Préférez le rapport privé GitHub si cette fonction est activée. Sinon, conta
 
 The existing edition's public key and signature are included for reproducibility. The private key used for the edition has been deleted. Establish a durable publisher-controlled signing key before signing new public releases; announce its fingerprint via a trusted independent channel. Do not commit any private signing key, live access token or real installation configuration.
 
-For the 2.1.0 preview, the outer single-file installation ZIP hash is:
+For the 2.1.1 preview, the outer single-file installation ZIP hash is:
 
 ```
-08e150e695536edf979ba641e9fab99478d74056304b62b879ab67591b0d7cd9
+e339751e5028d8800e68a3c55b36c0432595d51816f89e47aea4aef4d896f02e
 ```
 
 The bootstrap validates the inner signed ZIP offline. Replacing the complete outer archive could replace the bootstrap as well; users should check the outer digest against the trusted release note before running it.

@@ -6,4 +6,4 @@ Les contributions aux traductions, à la stabilité et à la documentation sont 
 
 Run the two test suites described in the README. Check both Plasma package trees when changing the QML or installer. See SECURITY.md for sensitive vulnerability reports.
 
-The signed program in `verification/PROGRAMME-SIGNE.zip` is the frozen 2.1.0 payload, not a build of future source changes. The verified installer must be rebuilt and signed using a maintainer-controlled key before each new public release.
+The signed program in `verification/PROGRAMME-SIGNE.zip` is the frozen 2.1.1 payload, not a build of future source changes. The verified installer must be rebuilt and signed using a maintainer-controlled key before each new public release.

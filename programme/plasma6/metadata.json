@@ -6,7 +6,7 @@
     "Description": "Image du jour de KDE Plasma et radar des précipitations pour votre ville",
     "Icon": "weather-showers",
     "Category": "Environment and Weather",
-    "Version": "2.1.0",
+    "Version": "2.1.1",
     "License": "MIT",
     "Authors": [
       {

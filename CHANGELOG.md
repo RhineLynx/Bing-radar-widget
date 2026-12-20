@@ -1,3 +1,10 @@
+# Version 2.1.1
+
+- Correction du premier rafraîchissement manuel lorsque le système vient de démarrer.
+- Le délai de 120 secondes entre deux demandes acceptées reste inchangé.
+- Test de régression déterministe et mise à jour des actions GitHub vers Node.js 24.
+- Nouveau programme signé et nouvelles empreintes de cette édition.
+
 # Version 2.1.0
 
 - Opacité initiale 55 % (minimum existant), réglable jusqu'à 100 %.

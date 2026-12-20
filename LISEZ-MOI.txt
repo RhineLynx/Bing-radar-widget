@@ -1,4 +1,4 @@
-BING & RADAR 2.1.0 — TOUT EN UN
+BING & RADAR 2.1.1 — TOUT EN UN
 
 1. Extrayez tout le ZIP, puis ouvrez le dossier Bing-Radar.
 2. Double-cliquez sur « Installer Bing & Radar » (icône météo).
@@ -19,7 +19,8 @@ ne s'installe pas. Téléchargez de nouveau le ZIP depuis sa source d'origine.
 Si OpenSSL ou un dialogue graphique est absent, installez openssl et
 KDialog depuis votre gestionnaire de logiciels (Discover), puis relancez.
 
-Le widget reste identique à la version 2.1.0 : ville libre, opacité
+Le widget conserve les fonctions de la version 2.1.0, et corrige le
+premier rafraîchissement après démarrage : ville libre, opacité
 initiale 55 %, service local authentifié, météo, radar et sauvegarde
 du fond KDE. Si vous mettez à jour une ancienne version, une reconnexion
 ou le redémarrage du bureau proposé lors de l'installation peut être

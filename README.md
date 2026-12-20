@@ -23,9 +23,9 @@
 
 ## Installation
 
-> **Preview release 2.1.0.** The application has been tested with automated fixtures and Qt 6, but the complete graphical installation still needs validation on real Debian systems running Plasma 5 and 6. Do not treat this as an independently audited or production-certified release.
+> **Preview release 2.1.1.** The application has been tested with automated fixtures and Qt 6, but the complete graphical installation still needs validation on real Debian systems running Plasma 5 and 6. Do not treat this as an independently audited or production-certified release.
 
-1. In the repository's **Releases** section, download the named release asset `Bing-Radar_2.1.0_tout-en-un.zip` (not GitHub's automatically generated source archive).
+1. In the repository's **Releases** section, download the named release asset `Bing-Radar_2.1.1_tout-en-un.zip` (not GitHub's automatically generated source archive).
 2. Extract the complete ZIP and open the `Bing-Radar` folder.
 3. Double-click **Installer Bing & Radar**. If Dolphin asks, permit execution.
 4. The window checks the SHA-256 digest, expected public key and Ed25519 signature of the enclosed payload. On success, click **Installer**. On failure, installation is blocked.
@@ -50,10 +50,10 @@ Change the city from the application menu (**Configurer Bing & Radar**), and rem
 
 The graphical verification checks the **inner signed payload**; the outer ZIP and verification bootstrap are not themselves authenticated by that check. Before running any downloaded code, compare the outer ZIP's SHA-256 to a trusted published release note or authenticated publisher channel.
 
-The 2.1.0 signed payload uses an ephemeral Ed25519 edition key. Its public-key DER SHA-256 fingerprint is:
+The 2.1.1 signed payload uses an ephemeral Ed25519 edition key. Its public-key DER SHA-256 fingerprint is:
 
 ```
-f57837f80f87c9914f22332e4ce38c31533bd15b771d13cc7a1796e985cfaa81
+8e791e5cf4aaad09544fba851eaef55c1b3a3e43761d97966a59171a6604430f
 ```
 
 The signing key was deleted after this edition was signed. A maintainer should establish a durable signing identity for subsequent public releases. The source and a copy of the exact signed payload are included so that the verification tests can be reproduced. See [SECURITY.md](SECURITY.md).
@@ -73,7 +73,7 @@ PYTHONPATH=programme python3 -m unittest discover -s tests -v
 python3 -m unittest discover -s verification/tests -v
 ```
 
-The second suite requires OpenSSL. At packaging time, all 29 application tests and 11 verification tests passed; the new GitHub workflow is provided to repeat them. Qt 6 was also exercised with a local mock service. The tests do not establish full real-world compatibility or a security audit.
+The second suite requires OpenSSL. At packaging time, all 30 application tests and 11 verification tests passed; the new GitHub workflow is provided to repeat them. Qt 6 was also exercised for the 2.1.0 release with a local mock service. The tests do not establish full real-world compatibility or a security audit.
 
 ## Licence and acknowledgements
 

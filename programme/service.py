@@ -713,7 +713,7 @@ class DataService:
         self.location_attempt = 0
         self.location_error = ''
         self.events = {key: threading.Event() for key in ('wallpaper', 'weather', 'radar')}
-        self.last_refresh = 0
+        self.last_refresh = None
         self.refresh_lock = threading.Lock()
 
     def get_location(self):
@@ -735,8 +735,9 @@ class DataService:
 
     def request_refresh(self):
         with self.refresh_lock:
-            if time.monotonic() - self.last_refresh < 120: return False
-            self.last_refresh = time.monotonic()
+            now = time.monotonic()
+            if self.last_refresh is not None and now - self.last_refresh < 120: return False
+            self.last_refresh = now
             for e in self.events.values(): e.set()
             return True
 

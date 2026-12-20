@@ -1,4 +1,4 @@
-# Bing & Radar 2.1.0 — sécurité, confidentialité et diffusion
+# Bing & Radar 2.1.1 — sécurité, confidentialité et diffusion
 
 ## Architecture et données
 

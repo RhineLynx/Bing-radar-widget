@@ -7,7 +7,7 @@ import secrets
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
-VERSION = '2.1.0'
+VERSION = '2.1.1'
 TOKEN_HEADER = 'X-Bing-Radar-Token'
 TOKEN_PATTERN = re.compile(r'[a-f0-9]{64}\Z')
 ALLOWED_HOSTS = frozenset({
