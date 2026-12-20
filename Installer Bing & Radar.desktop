@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Installer Bing & Radar
+Comment=Vérifier la signature et installer graphiquement
+Icon=weather-showers
+Terminal=false
+StartupNotify=false
+Exec=/usr/bin/python3 -I -c "import sys, pathlib, runpy, urllib.parse; arg=sys.argv[1]; p=urllib.parse.urlparse(arg); base=pathlib.Path(urllib.parse.unquote(p.path) if p.scheme=='file' else arg).parent / 'verification'; runpy.run_path(str(base / 'verifier.py'),run_name='__main__')" %k

@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "org.local.bingradar",
+    "Name": "Bing & Radar",
+    "Description": "Image du jour de KDE Plasma et radar des précipitations pour votre ville",
+    "Icon": "weather-showers",
+    "Category": "Environment and Weather",
+    "Version": "2.1.0",
+    "License": "MIT",
+    "Authors": [
+      {
+        "Name": "Bing & Radar"
+      }
+    ],
+    "EnabledByDefault": true
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

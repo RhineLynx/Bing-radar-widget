@@ -1,0 +1,4 @@
+#!/bin/sh
+# Alternative launcher if the file manager disallows .desktop entries.
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec /usr/bin/python3 -I "$here/verification/verifier.py"

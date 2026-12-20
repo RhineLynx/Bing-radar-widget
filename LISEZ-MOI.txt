@@ -1,0 +1,40 @@
+BING & RADAR 2.1.0 — TOUT EN UN
+
+1. Extrayez tout le ZIP, puis ouvrez le dossier Bing-Radar.
+2. Double-cliquez sur « Installer Bing & Radar » (icône météo).
+   Si Dolphin demande une confirmation, choisissez Exécuter.
+3. Une fenêtre vérifie automatiquement le programme avant l'installation.
+   Si tout est conforme, choisissez Installer. Pour contrôler le fichier
+   sans installer le widget, choisissez Fermer.
+4. Suivez les fenêtres pour choisir votre ville et ajouter le widget.
+
+AUCUN TERMINAL NÉCESSAIRE
+Le programme interne est vérifié puis ouvert automatiquement ; vous
+n'avez pas à extraire vous-même le ZIP situé dans verification.
+Si le raccourci est bloqué, double-cliquez sur Installer-Bing-Radar
+et choisissez Exécuter (pas Exécuter dans un terminal).
+
+En cas d'erreur d'empreinte, de clé publique ou de signature, le programme
+ne s'installe pas. Téléchargez de nouveau le ZIP depuis sa source d'origine.
+Si OpenSSL ou un dialogue graphique est absent, installez openssl et
+KDialog depuis votre gestionnaire de logiciels (Discover), puis relancez.
+
+Le widget reste identique à la version 2.1.0 : ville libre, opacité
+initiale 55 %, service local authentifié, météo, radar et sauvegarde
+du fond KDE. Si vous mettez à jour une ancienne version, une reconnexion
+ou le redémarrage du bureau proposé lors de l'installation peut être
+nécessaire. Les réglages d'apparence déjà enregistrés sont conservés.
+
+Le dossier verification contient le programme signé, la signature
+Ed25519, la clé publique et le petit lanceur graphique.
+Vous pouvez ouvrir PROGRAMME-SIGNE.zip pour inspecter les sources,
+les tests, la licence et les conditions des services.
+
+La vérification est entièrement locale, sans réseau. Elle prouve que le
+programme interne correspond à la version signée. Attention : le lanceur
+de vérification et sa clé voyagent dans l'archive extérieure ; une
+personne qui aurait remplacé l'archive entière pourrait aussi modifier
+le lanceur. Pour une diffusion publique, vérifiez l'empreinte SHA-256 de
+l'archive extérieure auprès de l'éditeur (par exemple dans les
+propriétés de Dolphin si l'onglet Sommes de contrôle est disponible).
+La signature n'est pas un audit de cybersécurité indépendant.
